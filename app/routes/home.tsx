@@ -1,5 +1,5 @@
 import type { Route } from "./+types/home";
-import { Welcome } from "../welcome/welcome";
+import { homelayout } from "../../components/layout/homelayout";
 
 export function meta({}: Route.MetaArgs) {
   return [
